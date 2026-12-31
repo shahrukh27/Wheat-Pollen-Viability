@@ -2,14 +2,14 @@ import torch
 
 class Config:
     # Directory Paths
-    RAW_DATA_DIR = r"D:\E\Research\polen_viability\images\original"
-    PROCESSED_DIR = r"E:/Research/Wheat-Pollen-Viability/data/processed"
+    RAW_DATA_DIR = r"path/to/raw/images"
+    PROCESSED_DIR = r"path/to/Wheat-Pollen-Viability/data/processed"
 
     OUTPUT_DIR_DICT = {
         "with_smoothed_if_weights": {
             'focal_dice': {
-                'model': r"E:\Research\Wheat-Pollen-Viability\outputs\with_smoothed_if_weights\convnext\focal_dice",
-                'mask': r"E:\Research\Wheat-Pollen-Viability\outputs\with_smoothed_if_weights\convnext\focal_dice\predicted_masks"}
+                'model': r"path/to/Wheat-Pollen-Viability/outputs/with_smoothed_if_weights/onvnext/focal_dice",
+                'mask': r"path/to/Wheat-Pollen-Viability/outputs/with_smoothed_if_weights/convnext/focal_dice/predicted_masks"}
         }
     }
     
@@ -33,7 +33,7 @@ class Config:
 
     GRADIENT_CLIPPING_MAX_NORM = 1.0
 
-    CONVNEXT_BACKBONE = r"E:\Research\Wheat-Pollen-Viability\backbone_models\facebook\convnextv2_atto"
+    CONVNEXT_BACKBONE = r"path/to/Wheat-Pollen-Viability/backbone_models/facebook/convnextv2_atto"
 
     HYPERPARAM_DICT = {
         "without_weights": {

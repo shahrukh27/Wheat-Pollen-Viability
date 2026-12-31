@@ -3,14 +3,14 @@ import torch
 
 class Config:
     # Directory Paths
-    RAW_DATA_DIR = r"D:\E\Research\polen_viability\images\original"
-    PROCESSED_DIR = r"E:/Research/Wheat-Pollen-Viability/data/processed"
+    RAW_DATA_DIR = r"path/to/raw/images"
+    PROCESSED_DIR = r"path/to/Wheat-Pollen-Viability/data/processed"
 
     OUTPUT_DIR_DICT = {
         "without_weights": {
-
-            'ce_tversky': {'model': r"E:\Research\Wheat-Pollen-Viability\outputs\without_weights\hrnetv2ocr\ce_tversky",
-                           'mask': r"E:\Research\Wheat-Pollen-Viability\outputs\without_weights\hrnetv2ocr\ce_tversky\predicted_masks"},
+            'ce_tversky': {
+                        'model': r"path/to/Wheat-Pollen-Viability/outputs/without_weights/hrnetv2ocr/ce_tversky",
+                        'mask': r"path/to/Wheat-Pollen-Viability/outputs/without_weights/hrnetv2ocr/ce_tversky/predicted_masks"},
         }
     }
 
@@ -38,7 +38,7 @@ class Config:
     LOG_IF_CLASS_WEIGHTS = torch.tensor([1.00, 3.10, 7.17]).to(DEVICE)
     ALPHA_FOCAL = [0.27, 0.83, 1.91]  ## uses LOG_IF_CLASS_WEIGHTS
 
-    HRNETV2OCR_BACKBONE = r"E:\Research\Wheat-Pollen-Viability\backbone_models\timm\hrnet_w32_ms_in1k"
+    HRNETV2OCR_BACKBONE = r"path/to/Wheat-Pollen-Viability/backbone_models/timm/hrnet_w32_ms_in1k"
 
     GRADIENT_CLIPPING_MAX_NORM = 1.0
 

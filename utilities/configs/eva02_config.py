@@ -3,14 +3,14 @@ import torch
 
 class Config:
     # Directory Paths
-    RAW_DATA_DIR = r"D:\E\Research\polen_viability\images\original"
-    PROCESSED_DIR = r"E:/Research/Wheat-Pollen-Viability/data/processed"
+    RAW_DATA_DIR = r"path/to/raw/images"
+    PROCESSED_DIR = r"path/to/Wheat-Pollen-Viability/data/processed"
 
     OUTPUT_DIR_DICT = {
         "without_weights": {
             "ce_dice": {
-                "model": r"E:\Research\Wheat-Pollen-Viability\outputs\without_weights\eva02\ce_dice",
-                "mask": r"E:\Research\Wheat-Pollen-Viability\outputs\without_weights\eva02\ce_dice\predicted_masks",
+                "model": r"path/to/Wheat-Pollen-Viability/outputs/without_weights/eva02/ce_dice",
+                "mask": r"path/to/Wheat-Pollen-Viability/outputs/without_weights/eva02/ce_dice/predicted_masks",
             }
         }
     }
@@ -31,7 +31,7 @@ class Config:
     SEED = 42
 
     EVA02_MODEL_NAME = "eva02_tiny_patch14_336"
-    EVA02_BACKBONE = r"E:\Research\Wheat-Pollen-Viability\backbone_models\timm\eva02_tiny_patch14_336"
+    EVA02_BACKBONE = r"path/to/Wheat-Pollen-Viability/backbone_models/timm/eva02_tiny_patch14_336"
     OUT_LAYER_INDICES = [2, 5, 8, 11]
 
     LOG_IF_CLASS_WEIGHTS = torch.tensor([1.00, 3.10, 7.17]).to(DEVICE)

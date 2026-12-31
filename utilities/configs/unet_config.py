@@ -3,13 +3,14 @@ import torch
 
 class Config:
     # Directory Paths
-    RAW_DATA_DIR = r"D:\E\Research\polen_viability\images\original"
-    PROCESSED_DIR = r"E:/Research/Wheat-Pollen-Viability/data/processed"
+    RAW_DATA_DIR = r"path/to/raw/images"
+    PROCESSED_DIR = r"path/to/Wheat-Pollen-Viability/data/processed"
 
     OUTPUT_DIR_DICT = {
         "without_weights" :{
-        'focal_dice': {'model': r"E:\Research\Wheat-Pollen-Viability\outputs\without_weights\unet\focal_dice",
-                    'mask': r"E:\Research\Wheat-Pollen-Viability\outputs\without_weights\unet\focal_dice\predicted_masks"},
+        'focal_dice': {
+                    'model': r"path/to/Wheat-Pollen-Viability/outputs/without_weights/unet/focal_dice",
+                    'mask': r"path/to/Wheat-Pollen-Viability/outputs/without_weights/unet/focal_dice/predicted_masks"},
         }
     }
 

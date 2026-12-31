@@ -5,13 +5,13 @@ import torch
 
 class Config:
     # Directory Paths
-    RAW_DATA_DIR = r"D:\E\Research\polen_viability\images\original"
-    PROCESSED_DIR = r"E:/Research/Wheat-Pollen-Viability/data/processed"
+    RAW_DATA_DIR = r"path/to/raw/images"
+    PROCESSED_DIR = r"path/to/Wheat-Pollen-Viability/data/processed"
 
     OUTPUT_DIR_DICT = {
         "with_smoothed_if_weights": {
-            'ce_dice': {'model': r"E:\Research\Wheat-Pollen-Viability\outputs\with_smoothed_if_weights\dinov2\ce_dice",
-                        'mask': r"E:\Research\Wheat-Pollen-Viability\outputs\with_smoothed_if_weights\dinov2\ce_dice\predicted_masks"}
+            'ce_dice': {'model': r"path/to/Wheat-Pollen-Viability/outputs/with_smoothed_if_weights/dinov2/ce_dice",
+                        'mask': r"path/to/Wheat-Pollen-Viability/outputs/with_smoothed_if_weights/dinov2/ce_dice/predicted_masks"}
         }
     }
 
@@ -30,7 +30,7 @@ class Config:
     EPOCHS = 100
     SEED = 42
 
-    DINOV2_BACKBONE = r"E:/Research/Wheat-Pollen-Viability/backbone_models/facebook/dinov2-small"
+    DINOV2_BACKBONE = r"path/to/Wheat-Pollen-Viability/backbone_models/facebook/dinov2-small"
     OUT_FEATURES = ["stage3", "stage6", "stage9", "stage12"]
     PATCH_SIZE = 14
 

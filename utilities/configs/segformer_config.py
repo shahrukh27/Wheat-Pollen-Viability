@@ -4,14 +4,14 @@ import torch
 
 class Config:
     # Directory Paths
-    RAW_DATA_DIR = r"D:\E\Research\polen_viability\images\original"
-    PROCESSED_DIR = r"E:/Research/Wheat-Pollen-Viability/data/processed"
+    RAW_DATA_DIR = r"path/to/raw/images"
+    PROCESSED_DIR = r"path/to/Wheat-Pollen-Viability/data/processed"
 
     OUTPUT_DIR_DICT = {
         "without_weights": {
-
-            'focal_dice': {'model': r"E:\Research\Wheat-Pollen-Viability\outputs\without_weights\segformer\focal_dice",
-                           'mask': r"E:\Research\Wheat-Pollen-Viability\outputs\without_weights\segformer\focal_dice\predicted_masks"}
+            'focal_dice': {
+                        'model': r"path/to/Wheat-Pollen-Viability/outputs/without_weights/segformer/focal_dice",
+                        'mask': r"path/to/Wheat-Pollen-Viability/outputs/without_weights/segformer/focal_dice/predicted_masks"}
         }
     }
 
@@ -30,7 +30,7 @@ class Config:
     EPOCHS = 100
     SEED = 42
 
-    SEGFORMER_BACKBONE = r"E:/Research/Wheat-Pollen-Viability/backbone_models/nvidia/mit-b0"
+    SEGFORMER_BACKBONE = r"path/to/Wheat-Pollen-Viability/backbone_models/nvidia/mit-b0"
 
     LOG_IF_CLASS_WEIGHTS = torch.tensor([1.00, 3.10, 7.17]).to(DEVICE)
     ALPHA_FOCAL = [0.27, 0.83, 1.91]  ## uses LOG_IF_CLASS_WEIGHTS

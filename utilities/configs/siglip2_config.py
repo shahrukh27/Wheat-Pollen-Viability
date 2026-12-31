@@ -4,14 +4,14 @@ import torch
 
 class Config:
     # Directory Paths
-    RAW_DATA_DIR = r"D:\E\Research\polen_viability\images\original"
-    PROCESSED_DIR = r"E:/Research/Wheat-Pollen-Viability/data/processed"
+    RAW_DATA_DIR = r"path/to/raw/images"
+    PROCESSED_DIR = r"path/to/Wheat-Pollen-Viability/data/processed"
 
     OUTPUT_DIR_DICT = {
         "with_smoothed_if_weights": {
             "focal_dice": {
-                "model": r"E:\Research\Wheat-Pollen-Viability\outputs\with_smoothed_if_weights\siglip\focal_dice",
-                "mask": r"E:\Research\Wheat-Pollen-Viability\outputs\with_smoothed_if_weights\siglip\focal_dice\predicted_masks"}
+                "model": r"path/to/Wheat-Pollen-Viability/outputs/with_smoothed_if_weights/siglip/focal_dice",
+                "mask": r"path/to/Wheat-Pollen-Viability/outputs/with_smoothed_if_weights/siglip/focal_dice/predicted_masks"}
         }
     }
 
@@ -33,7 +33,7 @@ class Config:
     PATCH_SIZE = 16
     OUT_LAYER_INDICES = [3, 6, 9, 12]
 
-    SIGLIP2_BACKBONE = r"E:/Research/Wheat-Pollen-Viability/backbone_models/google/siglip2-base-patch16-512"
+    SIGLIP2_BACKBONE = r"path/to/Wheat-Pollen-Viability/backbone_models/google/siglip2-base-patch16-512"
 
     LOG_IF_CLASS_WEIGHTS = torch.tensor([1.00, 3.10, 7.17]).to(DEVICE)
     ALPHA_FOCAL = [0.27, 0.83, 1.91]  ## uses LOG_IF_CLASS_WEIGHTS

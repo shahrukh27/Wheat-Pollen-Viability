@@ -3,14 +3,14 @@ import torch
 
 class Config:
     # Directory Paths
-    RAW_DATA_DIR = r"D:\E\Research\polen_viability\images\original"
-    PROCESSED_DIR = r"E:/Research/Wheat-Pollen-Viability/data/processed"
+    RAW_DATA_DIR = r"path/to/raw/images"
+    PROCESSED_DIR = r"path/to/Wheat-Pollen-Viability/data/processed"
 
     OUTPUT_DIR_DICT = {
         "with_smoothed_if_weights": {
             'ce_tversky': {
-                'model': r"E:\Research\Wheat-Pollen-Viability\outputs\with_smoothed_if_weights\transunet\ce_tversky",
-                'mask': r"E:\Research\Wheat-Pollen-Viability\outputs\with_smoothed_if_weights\transunet\ce_tversky\predicted_masks"
+                        'model': r"path/to/Wheat-Pollen-Viability/outputs/with_smoothed_if_weights/transunet/ce_tversky",
+                        'mask': r"path/to/Wheat-Pollen-Viability/outputs/with_smoothed_if_weights/transunet/ce_tversky/predicted_masks"
             }
         }
     }
@@ -30,8 +30,8 @@ class Config:
     EPOCHS = 100
     SEED = 42
 
-    CNN_CHECKPOINT_PATH = r"E:\Research\Wheat-Pollen-Viability\backbone_models\microsoft\resnet_18"
-    VIT_CHECKPOINT_PATH = r"E:\Research\Wheat-Pollen-Viability\backbone_models\WinKawaks\vit_tiny_patch16_224"
+    CNN_CHECKPOINT_PATH = r"path/to/Wheat-Pollen-Viability/backbone_models/microsoft/resnet_18"
+    VIT_CHECKPOINT_PATH = r"path/to/Wheat-Pollen-Viability/backbone_models/WinKawaks/vit_tiny_patch16_224"
 
     LOG_IF_CLASS_WEIGHTS = torch.tensor([1.00, 3.10, 7.17]).to(DEVICE)
     ALPHA_FOCAL = [0.27, 0.83, 1.91]  # uses LOG_IF_CLASS_WEIGHTS
