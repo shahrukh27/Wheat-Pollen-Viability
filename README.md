@@ -1,6 +1,6 @@
 <div align="center">
   
-# Small Models, Rare Labels: Segmenting Alexander-Stained Wheat Pollen
+# Lightweight Models, Rare Labels: Segmenting Alexander-Stained Wheat Pollen
 
 ![Domain Plant Phenotyping](https://img.shields.io/badge/Domain-Plant_Phenotyping-8062AB)
 ![Plant Wheat](https://img.shields.io/badge/Plant-Wheat-8A2BE2)
